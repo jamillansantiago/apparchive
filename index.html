@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AppArchive Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-icon">A</div>
+      <div>
+        <h1>AppArchive</h1>
+        <p>Catálogo de apps conectado a archive.org</p>
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="new">New</button>
+      <button class="tab" data-tab="hot">What's Hot</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>Busca apps en Archive.org</h2>
+      <p>Encuentra metadata, reseñas y descarga enlaces desde los repositorios de Archive.</p>
+    </div>
+    <form id="searchForm" class="search-box">
+      <input id="searchInput" type="search" placeholder="Buscar apps, juegos o software" aria-label="Buscar apps" />
+      <button type="submit">Buscar</button>
+    </form>
+  </section>
+
+  <main>
+    <section class="results-header">
+      <div>
+        <h3 id="resultsTitle">Tendencias de archive.org</h3>
+        <p>Explora el software más popular disponible en Archive.</p>
+      </div>
+      <div id="statusText" class="status-text"></div>
+    </section>
+    <section id="results" class="results-grid"></section>
+  </main>
+
+  <template id="cardTemplate">
+    <article class="app-card">
+      <img class="app-image" alt="Miniatura de app" />
+      <div class="app-info">
+        <div class="app-title-row">
+          <h4 class="app-title"></h4>
+          <span class="app-badge">Archive</span>
+        </div>
+        <p class="app-description"></p>
+        <div class="app-meta">
+          <span class="app-downloads"></span>
+          <span class="app-subject"></span>
+        </div>
+      </div>
+      <div class="app-actions">
+        <a class="app-link" target="_blank" rel="noreferrer">Ver</a>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
